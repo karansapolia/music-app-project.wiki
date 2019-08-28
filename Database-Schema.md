@@ -1,6 +1,6 @@
 Database schema designs for the App:
 
-### User model
+### User schema
 
 ```js
 {
@@ -25,7 +25,7 @@ Database schema designs for the App:
 
 ```
 
-### Song model
+### Song schema
 ```js
 {
   name: {
@@ -45,6 +45,25 @@ Database schema designs for the App:
   },
   likes: {
     type: Number
+  }
+}
+```
+
+### Playlist schema
+```js
+{
+  name: {
+    type: String,
+    required: true
+  },
+  user: {
+    type: Schema.Types.ObjectId,
+    ref: 'User',
+    required: true
+  }
+  songs: {
+    type: [Song],
+    required: true
   }
 }
 ```
