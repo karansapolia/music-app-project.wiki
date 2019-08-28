@@ -1,6 +1,4 @@
-Basic schema designs for the App:
-
-## Models
+Database schema designs for the App:
 
 ### User model
 
