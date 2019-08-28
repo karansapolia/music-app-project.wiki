@@ -9,8 +9,8 @@ detail - maximum three words describing the issue. Closest in meaning to commit 
 NOTE:
 - seperate words in detail with _  
 
-  Ex: karan/refac-user_login
+  **Ex**: karan/refac-user_login
 
-Examples: 
+**Examples**: 
 
 amit/fix-#23
