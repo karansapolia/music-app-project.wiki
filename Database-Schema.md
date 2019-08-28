@@ -1,4 +1,4 @@
-Database schema designs for the App:
+Tentative database schema designs for the App:
 
 ### User schema
 
