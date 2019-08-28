@@ -32,7 +32,7 @@ Tentative database schema designs for the App:
     type: String
   },
   length: {
-    type: number
+    type: Number
   },
   artist: {
     type: String
