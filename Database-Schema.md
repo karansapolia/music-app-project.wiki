@@ -42,6 +42,9 @@ Database schema designs for the App:
   },
   coverImage: {
     type: String
+  },
+  likes: {
+    type: Number
   }
 }
 ```
