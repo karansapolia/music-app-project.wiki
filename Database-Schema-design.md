@@ -24,3 +24,24 @@ Database schema designs for the App:
 }
 
 ```
+
+### Song model
+```js
+{
+  name: {
+    type: String
+  },
+  length: {
+    type: number
+  },
+  artist: {
+    type: String
+  },
+  album: {
+    type: String
+  },
+  coverImage: {
+    type: String
+  }
+}
+```
