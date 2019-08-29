@@ -1,5 +1,5 @@
 We adopt the commit message convention of [Angular.js](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit).
-Refer to a copy of Angular JS's commit convention doc below to understand how to write good commits for the Lumen Project.
+Refer to a copy of Angular JS's commit convention doc below to understand how to write good commits for this Project.
 
 ## <a name="commit"></a> Commit Message Guidelines
 
